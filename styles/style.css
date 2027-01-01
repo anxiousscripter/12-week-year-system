@@ -1,0 +1,88 @@
+:root {
+	/* backgrounds */
+	--bg-light: #fff;
+	--bg-dark: #16131f;
+
+	/* palette */
+	--palette-col-1: #f0d9e4;
+	--palette-col-2: #c1a0ac;
+	--palette-col-3: #806c79;
+	--palette-col-4: #4a3f4b;
+	--palette-col-5: #16131f;
+
+	/* accents */
+	--ac-light: #f8f7f7;
+	--ac-soft: #fff4f9;
+	--ac-due: #ffcc6d;
+	--ac-overdue: #ff9191;
+
+	/* fonts */
+	--fs-heading: 'Roboto Slab', serif;
+	--fs-body: 'Google Sans', sans-serif;
+	--fs-fallback:
+		system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+		Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+	/* text sizes */
+	--ts-sm: 0.85rem;
+	--ts-nm: 1rem;
+	--ts-lg: 1.15rem;
+	--ts-xl: 1.3rem;
+
+	/* texts */
+	--tc-heading: var(--palette-col-5);
+	--tc-body: var(--palette-col-4);
+	--tc-muted: var(--palette-col-2);
+	--tc-link: var(--palette-col-2);
+
+	/* lines */
+	--bc-main: var(--palette-col-1);
+	--bc-focus: var(--palette-col-2);
+	--bc-error: #ff3838;
+	--bc-success: #48ff48;
+	--bc-warning: #ffbe45;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--fs-body, var(--fs-fallback, sans-serif));
+	color: var(--tc-body);
+	line-height: 1.6;
+	letter-spacing: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--fs-heading, var(--fs-fallback, sans-serif));
+	color: var(--tc-heading);
+}
+
+p {
+	font-family: var(--fs-body, var(--fs-fallback, sans-serif));
+}
+
+input,
+select,
+textarea,
+button {
+	font: inherit;
+}
+
+img,
+svg {
+	max-width: 100%;
+	display: inline-block;
+}
